@@ -47,7 +47,9 @@ In practice, a small residual voltage is observed at the null position due to ca
 
 ## CIRCUIT DIAGRAM
 
-<img width="1004" height="1517" alt="LVDT" src="https://github.com/user-attachments/assets/fc69aab1-6fc8-4956-ae06-6f7bab696156" />
+
+<img width="1517" height="1004" alt="LVDT" src="https://github.com/user-attachments/assets/2d364804-3b94-447f-9703-f435c29619bf" />
+
 
 
 **Figure 1:** LVDT – construction and circuit diagram
