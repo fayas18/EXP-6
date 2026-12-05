@@ -57,18 +57,20 @@ In practice, a small residual voltage is observed at the null position due to ca
 ## SIMULATION USING VIRTUAL LAB
 
 Paste screenshots from the Virtual Lab showing the input voltage and frequency setting, the core position and the output voltage.
+<img width="1245" height="882" alt="Screenshot 2026-12-05 190943" src="https://github.com/user-attachments/assets/541653f8-1b94-4a19-9e47-93b7d50050ec" />
 
 ### A. Positive displacement of core
 
 
-<img width="992" height="680" alt="Screenshot 2026-12-04 234657" src="https://github.com/user-attachments/assets/3ff18585-ee72-40d0-a40a-d0432cfd1b3d" />
+<img width="1248" height="886" alt="Screenshot 2026-12-05 191002" src="https://github.com/user-attachments/assets/f80bc3a5-65e9-46ba-863a-7f6e1d994a98" />
+
+
 
 **Figure 2:** Virtual Lab – positive displacement of core
 
 ### B. Negative displacement of core
+<img width="1250" height="885" alt="Screenshot 2026-12-05 191019" src="https://github.com/user-attachments/assets/8a4a2da5-178a-42e3-822d-34601f686f7e" />
 
-
-<img width="937" height="657" alt="Screenshot 2026-12-04 234715" src="https://github.com/user-attachments/assets/1ebb1d90-ce72-479f-8210-96014732063c" />
 
 
 **Figure 3:** Virtual Lab – negative displacement of core
@@ -81,31 +83,31 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 | S. No. | Displacement x (mm) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
+| 1 |1 | 0.20|
+| 2 |2 |0.40 |
+| 3 |3 |0.60 |
+| 4 |4 |0.80 |
+| 5 |5 |1.0 |
+| 6 |6 |1.2 |
+| 7 |7 |1.4 |
+| 8 |8 |1.6 |
+| 9 |9 |1.8 |
+| 10 |10 |2.0 |
 
 ### B. Negative displacement of core
 
 | S. No. | Displacement x (mm) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
+| 1 |-1 |0.20 |
+| 2 | -2|0.40 |
+| 3 | -3|0.60 |
+| 4 | -4|0.80 |
+| 5 | -5|1.0 |
+| 6 | -6|1.2 |
+| 7 | -7| 1.4|
+| 8 | -8| 1.6|
+| 9 | -9|1.8 |
+| 10 | -10|2.0 |
 
 ## FORMULA
 
