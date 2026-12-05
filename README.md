@@ -117,7 +117,8 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ### Displacement vs output voltage (positive and negative directions)
 
-*[ Paste / draw the displacement vs output voltage graph here ]*
+<img width="1600" height="1105" alt="6 positive" src="https://github.com/user-attachments/assets/6bf5e58c-247b-481e-9deb-8de9c5bc5335" />
+<img width="1600" height="1245" alt="6 negative" src="https://github.com/user-attachments/assets/c705210b-9d08-421a-bc32-83adb3a250bf" />
 
 **Figure 4:** LVDT characteristics
 
